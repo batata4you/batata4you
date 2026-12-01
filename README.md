@@ -8,4 +8,4 @@ I’ll be happy to get any **feedback** or **code reviews** to help me improve �
 
 Thank you for visiting my page ❤️
 
-[![cat](images/cat.gif)](https://github.com/yumiaura/mycat)
+[![cat](images/cat.gif)](https://github.com/batata4you/mycat)
